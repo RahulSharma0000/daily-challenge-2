@@ -2,18 +2,18 @@
   /* Load your local font */
   @font-face {
     font-family: 'NothingDot';
-    src: url('/Ndot-55-DoenNkNm.ttf') format('truetype');
+    src: url('/fonts/Ndot-55-DoenNkNm.ttf') format('truetype');
     font-weight: 200 800;
  
   }
   @font-face {
     font-family: 'takifont';
-    src: url('/korataki-rg-3cf0d889.ttf');
+    src: url('/fonts/korataki-rg-3cf0d889.ttf');
   }
 
   @font-face {
     font-family: 'tech';
-    src: url('/Orbitron-VariableFont_wght.ttf');
+    src: url('./fonts/Orbitron-VariableFont_wght.ttf');
   }
 
   /* Create a Tailwind-friendly class */
