@@ -1,28 +1,29 @@
+@font-face {
+  font-family: 'NothingDot';
+  src: url('./fonts/Ndot-55-DoenNkNm.ttf') format('truetype');
+  font-weight: 200 800;
+}
 
-  /* Load your local font */
-  @font-face {
-    font-family: 'NothingDot';
-    src: url('/fonts/Ndot-55-DoenNkNm.ttf') format('truetype');
-    font-weight: 200 800;
- 
-  }
-  @font-face {
-    font-family: 'takifont';
-    src: url('/fonts/korataki-rg-3cf0d889.ttf');
-  }
+@font-face {
+  font-family: 'takifont';
+  src: url('./fonts/korataki-rg-3cf0d889.ttf') format('truetype');
+}
 
-  @font-face {
-    font-family: 'tech';
-    src: url('./fonts/Orbitron-VariableFont_wght.ttf');
-  }
+@font-face {
+  font-family: 'tech';
+  src: url('./fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
+}
 
-  /* Create a Tailwind-friendly class */
-  .font-nothing {
-    font-family: 'NothingDot', sans-serif;
-    letter-spacing: 0.05em; /* optional styling */
+/* Tailwind-friendly classes */
+.font-nothing {
+  font-family: 'NothingDot', sans-serif;
+  letter-spacing: 0.05em;
+}
 
-   
-  }
-   .font-taki{
-        font-family: 'takifont',sans-serif;
-    }
+.font-taki {
+  font-family: 'takifont', sans-serif;
+}
+
+.font-tech{
+  font-family: 'tech';
+}
