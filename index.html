@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nothing-LandingPage</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <style>
+  /* Load your local font */
+  @font-face {
+    font-family: 'NothingDot';
+    src: url('/Ndot-55-DoenNkNm.ttf') format('truetype');
+    font-weight: 200 800;
+ 
+  }
+  @font-face {
+    font-family: 'takifont';
+    src: url('/korataki-rg-3cf0d889.ttf');
+  }
+
+  @font-face {
+    font-family: 'tech';
+    src: url('/Orbitron-VariableFont_wght.ttf');
+  }
+
+  /* Create a Tailwind-friendly class */
+  .font-nothing {
+    font-family: 'NothingDot', sans-serif;
+    letter-spacing: 0.05em; /* optional styling */
+
+   
+  }
+   .font-taki{
+        font-family: 'takifont',sans-serif;
+    }
+</style>
+
+
+</head>
+<body>
+  <main class="relative w-[100vw] h-[100vh] overflow-hidden">
+  <!-- Video Background -->
+  <video 
+    autoplay 
+    loop 
+    muted 
+    playsinline 
+    class="absolute top-0 left-0 w-full h-full object-cover">
+    <source src="Nothing Phone (1).mp4" type="video/mp4" />
+  </video>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Navbar -->
+  <nav class="absolute top-0 left-0 w-full flex items-center justify-between px-8 py-6 z-20 text-white">
+    <div class="text-2xl font-bold tracking-widest font-nothing">NOTHING</div>
+    <ul class="hidden md:flex space-x-10 font-light text-lg">
+      <li><a href="#">Phone</a></li>
+      <li><a href="#">Audio</a></li>
+      <li><a href="#">Accessories</a></li>
+      <li><a href="#">Community</a></li>
+      <li><a href="#">Support</a></li>
+    </ul>
+    <div class="space-x-4 flex items-center">
+      <button class="px-4 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">Shop</button>
+      <button class="md:hidden text-2xl">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-6">
+    <h1 class="text-8xl md:text-7xl font-bold font-taki ">Experience Transparency</h1>
+    <p class="mt-4 text-lg md:text-2xl max-w-2xl">The new Nothing Phone. <br> Designed to be different, built to stand out.</p>
+    <div class="mt-6 flex gap-4">
+      <button class="px-6 py-3 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition">Shop Now</button>
+      <button class="px-6 py-3 border border-white text-white rounded-full hover:bg-white hover:text-black transition">Learn More</button>
+    </div>
+  </div>
+</main>
+
+    
+</body>
+</html>
